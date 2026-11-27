@@ -6,7 +6,7 @@
 
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
 
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+- Interested in: [ AI-ML ]
 
 ## Technical Skills
 
